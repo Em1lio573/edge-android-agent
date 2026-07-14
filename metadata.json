@@ -1,0 +1,8 @@
+{
+  "name": "EdgeSync",
+  "description": "App that bridges physical devices (ESP32/Arduino) to a FastAPI backend. Supports USB Serial OTG, Bluetooth SPP/BLE, and caches readings using Room for offline sync via WorkManager.",
+  "requestFramePermissions": [
+    "usb"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

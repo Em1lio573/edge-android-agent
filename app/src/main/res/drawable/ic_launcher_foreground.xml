@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group 
+        android:translateX="30"
+        android:translateY="30"
+        android:scaleX="2.0"
+        android:scaleY="2.0">
+        <!-- Hexagon Base (Edge) -->
+        <path
+            android:fillColor="#00E5FF"
+            android:pathData="M12,2 L22,7.77 L22,19.32 L12,25.1 L2,19.32 L2,7.77 Z" />
+        <!-- Inner Sync Logic -->
+        <path
+            android:strokeColor="#1A237E"
+            android:strokeWidth="1.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M8,10 C8,10 12,6 16,10 M16,10 L16,7 M16,10 L13,10 M16,17 C16,17 12,21 8,17 M8,17 L8,20 M8,17 L11,17" />
+        <!-- Outer Nodes (Sensors/Cloud) -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M12,0.5 a1.5,1.5 0 1 0 0.1,0 z M23.5,7 a1.5,1.5 0 1 0 0.1,0 z M0.5,20 a1.5,1.5 0 1 0 0.1,0 z" />
+    </group>
+</vector>

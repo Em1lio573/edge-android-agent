@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- CH340, CP210x, FTDI, CDC-ACM common VID/PIDs -->
+    <usb-device vendor-id="6790" product-id="29987" /> <!-- CH340 -->
+    <usb-device vendor-id="4292" product-id="60000" /> <!-- CP210x -->
+    <usb-device vendor-id="1027" product-id="24577" /> <!-- FT232 -->
+    <usb-device vendor-id="9025" /> <!-- Arduino (various) -->
+    <usb-device vendor-id="11914" /> <!-- Raspberry Pi Pico -->
+</resources>
